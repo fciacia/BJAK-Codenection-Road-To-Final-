@@ -1,0 +1,486 @@
+brand,model
+Aion,Y Plus
+Aion,ES
+Audi,A3 Sedan
+Audi,RS3 Sedan
+Audi,RS4 Avant
+Audi,A5 Sportback
+Audi,RS5 Sportback
+Audi,RS6 Avant
+Audi,A7 Sportback
+Audi,RS7 Sportback
+Audi,A8
+Audi,Q2
+Audi,Q3
+Audi,Q3 Sportback
+Audi,Q5
+Audi,Q5 Sportback
+Audi,Q7
+Audi,Q8
+Audi,Q8 e-tron
+Audi,e-tron GT
+Audi,Q8 e-tron Sportback
+Audi,SQ8 e-tron
+Audi,SQ8 Sportback e-tron
+Audi,RSQ8
+Audi,A1
+Audi,A1 Sportback
+Audi,A4
+Audi,A5 Coupe
+Audi,A6
+Audi,TT
+Audi,R8
+BMW,M135i
+BMW,M2 Coupe
+BMW,2 Series Gran Coupe
+BMW,3 Series
+BMW,3 Series M
+BMW,M3
+BMW,4 Series Coupe
+BMW,M4 Coupe
+BMW,i4
+BMW,i4 M50
+BMW,5 Series
+BMW,i5
+BMW,M5
+BMW,6 Series GT
+BMW,7 Series
+BMW,i7
+BMW,8 Series M Coupe
+BMW,8 Series Gran Coupe
+BMW,X1
+BMW,iX1
+BMW,iX2
+BMW,X3
+BMW,iX3
+BMW,X4
+BMW,iX
+BMW,iX M60
+BMW,X5
+BMW,X6
+BMW,X7
+BMW,Z4
+BMW,1 Series
+BMW,2 Series Coupe
+BMW,2 Series Active Tourer
+BMW,2 Series Gran Tourer
+BMW,3 Series GT
+BMW,4 Series Convertible
+BMW,4 Series Gran Coupe
+BMW,5 Series GT
+BMW,6 Series Coupe
+BMW,M6 Coupe
+BMW,6 Series Convertible
+BMW,6 Series Gran Coupe
+BMW,M6 Gran Coupe
+BMW,X2
+BMW,X2 M35i
+BMW,X6 M
+BMW,i3s
+BMW,i8 Coupe
+Borgward,BX5
+BYD,Atto 2
+BYD,Atto 3
+BYD,Dolphin
+BYD,M6
+BYD,Seal
+BYD,Sealion 7
+Chery,Omoda 5
+Chery,Tiggo Cross
+Chery,Tiggo 7 Pro
+Chery,Tiggo 8 Pro
+Chery,Omoda E5
+Chery,Maxime
+Chevrolet,Sonic
+Chevrolet,Sonic Sedan
+Chevrolet,Malibu
+Chevrolet,Cruze
+Chevrolet,Orlando
+Chevrolet,Captiva
+Chevrolet,Colorado
+Citroen,DS3
+Citroen,DS4
+Citroen,DS5
+Citroen,DS7 Crossback
+Citroen,C4 Picasso
+Citroen,Grand C4 Picasso
+Denza,D9
+Dongfeng,Box
+Ford,Ranger
+Ford,Ranger Raptor
+Ford,Mustang
+Ford,Everest
+Ford,Fiesta
+Ford,Fiesta Sedan
+Ford,Fiesta ST
+Ford,Focus
+Ford,Focus Sedan
+Ford,Focus ST
+Ford,Mondeo
+Ford,S-MAX
+Ford,EcoSport
+Ford,Kuga
+GAC,GS3
+GAC,M8
+Haval,H1
+Haval,H2
+Honda,WR-V
+Honda,City
+Honda,City Hatchback
+Honda,Civic
+Honda,Civic Type R
+Honda,Accord
+Honda,HR-V
+Honda,e:N1
+Honda,CR-V
+Honda,Jazz
+Honda,BR-V
+Honda,Stream
+Honda,Odyssey
+Honda,CR-Z
+Hyundai,Tucson
+Hyundai,Santa Fe
+Hyundai,Staria
+Hyundai,i10
+Hyundai,Creta
+Hyundai,Kona
+Hyundai,Kona Electric
+Hyundai,Elantra
+Hyundai,Ioniq
+Hyundai,i30
+Hyundai,i30 N
+Hyundai,Ioniq 5
+Hyundai,Ioniq 6
+Hyundai,Veloster
+Hyundai,Sonata
+Hyundai,i40 Sedan
+Hyundai,i40 Tourer
+Hyundai,Palisade
+Hyundai,Grand Starex
+Hyundai,Genesis
+iCaur,V23
+iCaur,03
+Infiniti,Q50
+Infiniti,Q60
+Infiniti,Q70
+Infiniti,QX50
+Infiniti,QX70
+Infiniti,QX80
+Isuzu,D-MAX
+Isuzu,MU-X
+JAC,T9
+JAC,T9 EV
+Jaguar,XE
+Jaguar,XF
+Jaguar,XJ
+Jaguar,F-Pace
+Jaguar,I-Pace
+Jaguar,XFR
+Jaguar,XKR
+Jeep,Compass
+Jeep,Cherokee
+Jeep,Grand Cherokee
+Jeep,Grand Cherokee SRT
+Jeep,Wrangler
+Jetour,Dashing
+Jetour,VT9
+JMC,Vigus Pro
+Kia,Sportage
+Kia,Niro EV
+Kia,Sorento
+Kia,Carnival
+Kia,EV6
+Kia,EV9
+Kia,Picanto
+Kia,Rio
+Kia,Rio Sedan
+Kia,Cerato
+Kia,Cerato Koup
+Kia,Optima
+Kia,Stinger
+Kia,Pregio
+Kia,Seltos
+Leapmotor,C10
+Lexus,ES
+Lexus,LS
+Lexus,NX
+Lexus,RX
+Lexus,RZ
+Lexus,LX
+Lexus,LC
+Lexus,UX
+Lexus,LM
+Lexus,LBX
+Lexus,CT
+Lexus,IS
+Lexus,RC
+Lexus,RC F
+Lexus,GS
+Lexus,GS F
+Lotus,Eletre
+Lotus,Emira
+Lotus,Emeya
+Lotus,Elise
+Lotus,Exige Coupe
+Lotus,Exige Roadster
+Lotus,Evora
+Maserati,Ghibli
+Maxus,V80
+Maxus,MIFA 9
+Mazda,2 Hatchback
+Mazda,2 Sedan
+Mazda,3 Hatchback
+Mazda,3 Sedan
+Mazda,6 Sedan
+Mazda,6 Grand Touring
+Mazda,CX-3
+Mazda,CX-5
+Mazda,CX-8
+Mazda,CX-9
+Mazda,BT-50
+Mazda,MX-5
+Mazda,MX-30
+Mazda,CX-30
+Mazda,CX-60
+Mazda,CX-80
+Mazda,Biante
+Mazda,5
+Mazda,8
+Mercedes-Benz,AMG A-Class
+Mercedes-Benz,A-Class Sedan
+Mercedes-Benz,AMG A-Class Sedan
+Mercedes-Benz,AMG CLA
+Mercedes-Benz,GLA
+Mercedes-Benz,AMG GLA
+Mercedes-Benz,EQA
+Mercedes-Benz,GLB
+Mercedes-Benz,AMG GLB
+Mercedes-Benz,EQB
+Mercedes-Benz,C-Class
+Mercedes-Benz,AMG C-Class
+Mercedes-Benz,GLC
+Mercedes-Benz,GLC Coupe
+Mercedes-Benz,AMG GLC Coupe
+Mercedes-Benz,EQC
+Mercedes-Benz,E-Class
+Mercedes-Benz,GLE
+Mercedes-Benz,AMG GLE
+Mercedes-Benz,AMG GLE Coupe
+Mercedes-Benz,S-Class
+Mercedes-Benz,Maybach S-Class
+Mercedes-Benz,EQS
+Mercedes-Benz,GLS
+Mercedes-Benz,Maybach GLS
+Mercedes-Benz,G-Class
+Mercedes-Benz,AMG G-Class
+Mercedes-Benz,Vito Tourer
+Mercedes-Benz,AMG GT
+Mercedes-Benz,AMG GT 4-Door
+Mercedes-Benz,EQE
+Mercedes-Benz,AMG EQE
+Mercedes-Benz,AMG EQS
+Mercedes-Benz,AMG SL
+Mercedes-Benz,EQS SUV
+Mercedes-Benz,EQE SUV
+Mercedes-Benz,AMG S-Class
+Mercedes-Benz,CLE
+Mercedes-Benz,Maybach EQS SUV
+Mercedes-Benz,EQV
+Mercedes-Benz,A-Class
+Mercedes-Benz,B-Class
+Mercedes-Benz,CLA
+Mercedes-Benz,C-Class Coupe
+Mercedes-Benz,AMG C-Class Coupe
+Mercedes-Benz,C-Class Cabriolet
+Mercedes-Benz,AMG GLC
+Mercedes-Benz,AMG E-Class
+Mercedes-Benz,E-Class Coupe
+Mercedes-Benz,E-Class Cabriolet
+Mercedes-Benz,CLS
+Mercedes-Benz,AMG CLS
+Mercedes-Benz,GLE Coupe
+Mercedes-Benz,AMG S-Class Coupe
+Mercedes-Benz,S-Class Cabriolet
+Mercedes-Benz,V-Class
+Mercedes-Benz,R-Class
+Mercedes-Benz,SLC
+Mercedes-Benz,SLC AMG
+Mercedes-Benz,SL-Class
+Mercedes-Benz,SLS AMG
+Mercedes-Benz,SLS AMG Roadster
+MG,Cyberster
+MG,4
+MG,5
+MG,HS
+MG,ZS EV
+MG,S5
+MINI,3 Door
+MINI,5 Door
+MINI,Aceman
+MINI,Clubman
+MINI,Countryman
+MINI,Electric
+MINI,Convertible
+MINI,Coupe
+MINI,Paceman
+Mitsubishi,Triton
+Mitsubishi,Xpander
+Mitsubishi,Mirage
+Mitsubishi,Attrage
+Mitsubishi,Lancer
+Mitsubishi,Lancer Sportback
+Mitsubishi,ASX
+Mitsubishi,Outlander
+Mitsubishi,Pajero
+Mitsubishi,Pajero Sport
+Neta,Neta V
+Neta,Neta X
+Nissan,Almera
+Nissan,Leaf
+Nissan,Serena S-Hybrid
+Nissan,X-Trail
+Nissan,Navara
+Nissan,NV200
+Nissan,Kicks e-Power
+Nissan,Latio Sedan
+Nissan,Latio Hatchback
+Nissan,Sylphy
+Nissan,Teana
+Nissan,X-Gear
+Nissan,Grand Livina
+Nissan,Murano
+Nissan,Elgrand
+Nissan,370Z Coupe
+Nissan,370Z Roadster
+Nissan,NV350 Urvan
+Perodua,Axia
+Perodua,Bezza
+Perodua,Myvi
+Perodua,Alza
+Perodua,Aruz
+Perodua,Ativa
+Perodua,Viva
+Peugeot,408
+Peugeot,2008
+Peugeot,3008
+Peugeot,5008
+Peugeot,Landtrek
+Peugeot,208
+Peugeot,208 GTi
+Peugeot,308
+Peugeot,508
+Peugeot,508 SW
+Peugeot,RCZ
+Porsche,Panamera
+Porsche,Cayenne
+Proton,Saga
+Proton,Iriz
+Proton,Persona
+Proton,S70
+Proton,X50
+Proton,X70
+Proton,X90
+Proton,eMas 7
+Proton,eMas 5
+Proton,Satria Neo
+Proton,Preve
+Proton,Suprima S
+Proton,Inspira
+Proton,Perdana
+Proton,Ertiga
+Proton,Exora
+Renault,Fluence
+Renault,Captur
+Renault,Koleos
+Renault,Clio
+Renault,Megane RS
+Renault,Zoe
+Renault,Megane
+Renault,Twizy
+Renault,Clio RS
+smart,#1
+smart,#3
+smart,#5
+Subaru,WRX
+Subaru,Outback
+Subaru,XV
+Subaru,Forester
+Subaru,BRZ
+Subaru,Legacy Sedan
+Subaru,Legacy Wagon
+Suzuki,Swift Sport
+Suzuki,Jimny
+Suzuki,Jimny 5-Door
+Suzuki,Alto
+Suzuki,Swift
+Suzuki,SX4
+Suzuki,S-Cross
+Suzuki,Kizashi
+Suzuki,Grand Vitara
+Tesla,Model 3
+Tesla,Model Y
+Toyota,Yaris
+Toyota,GR Yaris
+Toyota,Vios
+Toyota,Corolla
+Toyota,Camry
+Toyota,Veloz
+Toyota,Innova Zenix
+Toyota,Alphard
+Toyota,Vellfire
+Toyota,Corolla Cross
+Toyota,Fortuner
+Toyota,Harrier
+Toyota,Hilux
+Toyota,GR Supra
+Toyota,Hiace
+Toyota,GR86
+Toyota,GR Corolla
+Toyota,Avanza
+Toyota,Sienta
+Toyota,Innova
+Toyota,Previa
+Toyota,Rush
+Toyota,C-HR
+Toyota,RAV4
+Toyota,86
+Toyota,Prius
+Toyota,Prius c
+Volkswagen,Golf GTI
+Volkswagen,Golf R
+Volkswagen,Arteon
+Volkswagen,Tiguan Allspace
+Volkswagen,Touareg
+Volkswagen,Vento
+Volkswagen,Polo
+Volkswagen,Polo GTI
+Volkswagen,Jetta
+Volkswagen,Golf
+Volkswagen,Beetle
+Volkswagen,Scirocco
+Volkswagen,Scirocco R
+Volkswagen,Eos
+Volkswagen,Passat
+Volkswagen,CC
+Volkswagen,Passat CC R-Line
+Volkswagen,Tiguan
+Volkswagen,Cross Touran
+Volkswagen,Sharan
+Volvo,EX30
+Volvo,EX90
+Volvo,EC40
+Volvo,XC40
+Volvo,XC40 Recharge Electric
+Volvo,S60
+Volvo,V60
+Volvo,XC60
+Volvo,S90
+Volvo,XC90
+Volvo,V40
+Volvo,S80
+Volvo,V90
+Xpeng,G6
+Xpeng,X9
+Zeekr,X
+Zeekr,009
+Zeekr,7X

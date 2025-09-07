@@ -1,0 +1,496 @@
+brand,model,year_start,year_end,still_produced,source,confidence
+Aion,Aion Y Plus,2023,2025,Yes,High Confidence Database,1.0
+Aion,Aion ES,2019,2025,Yes,High Confidence Database,1.0
+Alfa Romeo,Alfa Romeo Giulietta,2010,2020,No,High Confidence Database,1.0
+Alfa Romeo,Alfa Romeo 159,2005,2011,No,High Confidence Database,1.0
+Audi,Audi A3 Sedan,2020,2025,Yes,High Confidence Database,1.0
+Audi,Audi RS3 Sedan,2022,2025,Yes,High Confidence Database,1.0
+Audi,Audi RS4 Avant,2020,2025,Yes,High Confidence Database,1.0
+Audi,Audi A5 Sportback,2016,2025,Yes,High Confidence Database,1.0
+Audi,Audi RS5 Sportback,2018,2025,Yes,High Confidence Database,1.0
+Audi,Audi RS6 Avant,2020,2025,Yes,High Confidence Database,1.0
+Audi,Audi A7 Sportback,2018,2025,Yes,High Confidence Database,1.0
+Audi,Audi RS7 Sportback,2020,2025,Yes,High Confidence Database,1.0
+Audi,Audi A8,2017,2025,Yes,High Confidence Database,1.0
+Audi,Audi Q2,2016,2025,No,High Confidence Database,1.0
+Audi,Audi Q3,2018,2025,Yes,High Confidence Database,1.0
+Audi,Audi Q3 Sportback,2019,2025,Yes,High Confidence Database,1.0
+Audi,Audi Q5,2017,2025,Yes,High Confidence Database,1.0
+Audi,Audi Q5 Sportback,2021,2025,Yes,High Confidence Database,1.0
+Audi,Audi Q7,2015,2025,Yes,High Confidence Database,0.9
+Audi,Audi Q8,2018,2025,Yes,High Confidence Database,1.0
+Audi,Audi Q8 e-tron,2023,2025,Yes,High Confidence Database,1.0
+Audi,Audi e-tron GT,2021,2025,Yes,High Confidence Database,1.0
+Audi,Audi Q8 e-tron Sportback,2023,2025,Yes,High Confidence Database,1.0
+Audi,Audi SQ8 e-tron,2023,2025,Yes,High Confidence Database,1.0
+Audi,Audi SQ8 Sportback e-tron,2023,2025,Yes,High Confidence Database,1.0
+Audi,Audi RSQ8,2020,2025,Yes,High Confidence Database,1.0
+Audi,Audi A1,2018,2025,No,High Confidence Database,1.0
+Audi,Audi A1 Sportback,2018,2025,No,High Confidence Database,1.0
+Audi,Audi A4,2016,2025,Yes,High Confidence Database,1.0
+Audi,Audi A5 Coupe,2016,2025,Yes,High Confidence Database,1.0
+Audi,Audi A6,2018,2025,Yes,High Confidence Database,1.0
+Audi,Audi TT,2014,2023,No,High Confidence Database,1.0
+Audi,Audi R8,2015,2025,Yes,High Confidence Database,1.0
+BMW,BMW M135i,2019,2025,Yes,High Confidence Database,1.0
+BMW,BMW M2 Coupe,2016,2025,Yes,High Confidence Database,1.0
+BMW,BMW 2 Series Gran Coupe,2020,2025,Yes,High Confidence Database,1.0
+BMW,BMW 3 Series,2019,2025,Yes,High Confidence Database,1.0
+BMW,BMW 3 Series M,2019,2025,Yes,Partial Word Match,0.8
+BMW,BMW M3,2021,2025,Yes,High Confidence Database,1.0
+BMW,BMW 4 Series Coupe,2020,2025,Yes,High Confidence Database,1.0
+BMW,BMW M4 Coupe,2021,2025,Yes,High Confidence Database,1.0
+BMW,BMW i4,2021,2025,Yes,High Confidence Database,1.0
+BMW,BMW i4 M50,2021,2025,Yes,High Confidence Database,1.0
+BMW,BMW 5 Series,2017,2025,Yes,High Confidence Database,0.9
+BMW,BMW i5,2023,2025,Yes,High Confidence Database,1.0
+BMW,BMW M5,2018,2025,Yes,High Confidence Database,0.9
+BMW,BMW 6 Series GT,2017,2020,No,High Confidence Database,1.0
+BMW,BMW 7 Series,2022,2025,Yes,High Confidence Database,1.0
+BMW,BMW i7,2022,2025,Yes,High Confidence Database,1.0
+BMW,BMW 8 Series M Coupe,2019,2025,Yes,High Confidence Database,1.0
+BMW,BMW 8 Series Gran Coupe,2020,2025,Yes,High Confidence Database,1.0
+BMW,BMW X1,2022,2025,Yes,High Confidence Database,1.0
+BMW,BMW iX1,2022,2025,Yes,High Confidence Database,1.0
+BMW,BMW iX2,2024,2025,Yes,High Confidence Database,1.0
+BMW,BMW X3,2020,2025,Yes,High Confidence Database,1.0
+BMW,BMW iX3,2020,2025,Yes,High Confidence Database,1.0
+BMW,BMW X4,2018,2025,Yes,High Confidence Database,0.9
+BMW,BMW iX,2021,2025,Yes,High Confidence Database,1.0
+BMW,BMW iX M60,2022,2025,Yes,High Confidence Database,1.0
+BMW,BMW X5,2018,2025,Yes,High Confidence Database,0.9
+BMW,BMW X6,2019,2025,Yes,High Confidence Database,0.9
+BMW,BMW X7,2018,2025,Yes,High Confidence Database,1.0
+BMW,BMW Z4,2018,2025,Yes,High Confidence Database,0.9
+BMW,BMW 1 Series,2019,2025,Yes,High Confidence Database,0.9
+BMW,BMW 2 Series Coupe,2019,2025,Yes,Partial Word Match,0.8
+BMW,BMW 2 Series Active Tourer,2022,2025,Yes,High Confidence Database,1.0
+BMW,BMW 2 Series Gran Tourer,2015,2022,No,High Confidence Database,1.0
+BMW,BMW 3 Series GT,2013,2019,No,High Confidence Database,1.0
+BMW,BMW 4 Series Convertible,2021,2025,Yes,High Confidence Database,1.0
+BMW,BMW 4 Series Gran Coupe,2014,2021,No,High Confidence Database,1.0
+BMW,BMW 5 Series GT,2009,2017,No,High Confidence Database,1.0
+BMW,BMW 6 Series Coupe,2011,2018,No,High Confidence Database,1.0
+BMW,BMW M6 Coupe,2012,2018,No,High Confidence Database,1.0
+BMW,BMW 6 Series Convertible,2011,2018,No,High Confidence Database,1.0
+BMW,BMW 6 Series Gran Coupe,2012,2018,No,High Confidence Database,1.0
+BMW,BMW M6 Gran Coupe,2013,2018,No,High Confidence Database,1.0
+BMW,BMW X2,2018,2025,Yes,High Confidence Database,0.9
+BMW,BMW X2 M35i,2019,2025,Yes,High Confidence Database,1.0
+BMW,BMW X6 M,2020,2025,Yes,High Confidence Database,1.0
+BMW,BMW i3s,2017,2022,No,High Confidence Database,1.0
+BMW,BMW i8 Coupe,2014,2020,No,High Confidence Database,1.0
+Borgward,Borgward BX5,2016,2019,No,High Confidence Database,1.0
+BYD,BYD Atto 2,2023,2025,Yes,High Confidence Database,1.0
+BYD,BYD Atto 3,2021,2025,Yes,High Confidence Database,1.0
+BYD,BYD Dolphin,2021,2025,Yes,High Confidence Database,1.0
+BYD,BYD M6,2014,2017,No,High Confidence Database,1.0
+BYD,BYD Seal,2022,2025,Yes,High Confidence Database,1.0
+BYD,BYD Sealion 7,2024,2025,Yes,High Confidence Database,1.0
+Chery,Chery Omoda 5,2022,2025,Yes,High Confidence Database,1.0
+Chery,Chery Tiggo Cross,2020,2025,Yes,High Confidence Database,0.9
+Chery,Chery Tiggo 7 Pro,2020,2025,Yes,High Confidence Database,1.0
+Chery,Chery Tiggo 8 Pro,2021,2025,Yes,High Confidence Database,1.0
+Chery,Chery Omoda E5,2023,2025,Yes,High Confidence Database,1.0
+Chery,Chery Maxime,2018,2025,Yes,High Confidence Database,0.9
+Chevrolet,Chevrolet Sonic,2012,2020,No,High Confidence Database,1.0
+Chevrolet,Chevrolet Sonic Sedan,2012,2020,No,High Confidence Database,1.0
+Chevrolet,Chevrolet Malibu,2016,2023,No,High Confidence Database,1.0
+Chevrolet,Chevrolet Cruze,2016,2023,No,High Confidence Database,1.0
+Chevrolet,Chevrolet Orlando,2011,2018,No,High Confidence Database,1.0
+Chevrolet,Chevrolet Captiva,2019,2025,Yes,High Confidence Database,1.0
+Chevrolet,Chevrolet Colorado,2012,2025,Yes,High Confidence Database,1.0
+Citroen,Citroen DS3,2009,2019,No,High Confidence Database,1.0
+Citroen,Citroen DS4,2011,2018,No,High Confidence Database,1.0
+Citroen,Citroen DS5,2011,2018,No,High Confidence Database,1.0
+Citroen,Citroen DS7 Crossback,2017,2025,Yes,High Confidence Database,1.0
+Citroen,Citroen C4 Picasso,2013,2018,No,High Confidence Database,1.0
+Citroen,Citroen Grand C4 Picasso,2013,2018,No,High Confidence Database,1.0
+Denza,Denza D9,2022,2025,Yes,High Confidence Database,1.0
+Dongfeng,Dongfeng Box,2023,2025,Yes,Model Variation Match,0.3
+Ford,Ford Ranger,2019,2025,Yes,High Confidence Database,1.0
+Ford,Ford Ranger Raptor,2019,2025,Yes,Partial Word Match,0.8
+Ford,Ford Mustang,2024,2025,Yes,High Confidence Database,1.0
+Ford,Ford Everest,2015,2025,Yes,High Confidence Database,1.0
+Ford,Ford Fiesta,2017,2023,No,High Confidence Database,1.0
+Ford,Ford Fiesta Sedan,2010,2019,No,High Confidence Database,1.0
+Ford,Ford Fiesta ST,2018,2023,No,High Confidence Database,1.0
+Ford,Ford Focus,2018,2025,Yes,High Confidence Database,1.0
+Ford,Ford Focus Sedan,2018,2022,No,High Confidence Database,1.0
+Ford,Ford Focus ST,2019,2025,Yes,High Confidence Database,1.0
+Ford,Ford Mondeo,2014,2022,No,High Confidence Database,1.0
+Ford,Ford S-MAX,2015,2025,Yes,High Confidence Database,0.9
+Ford,Ford EcoSport,2012,2022,No,High Confidence Database,1.0
+Ford,Ford Kuga,2020,2025,Yes,High Confidence Database,1.0
+GAC,GAC GS3,2017,2025,Yes,High Confidence Database,0.9
+GAC,GAC M8,2017,2025,Yes,High Confidence Database,0.9
+Haval,Haval H1,2014,2025,Yes,High Confidence Database,0.9
+Haval,Haval H2,2014,2025,Yes,High Confidence Database,0.9
+Honda,Honda WR-V,2017,2025,Yes,Model Variation Match,0.8
+Honda,Honda City,2020,2025,Yes,High Confidence Database,1.0
+Honda,Honda City Hatchback,2021,2025,Yes,High Confidence Database,1.0
+Honda,Honda Civic,2022,2025,Yes,High Confidence Database,1.0
+Honda,Honda Civic Type R,2022,2025,Yes,High Confidence Database,1.0
+Honda,Honda Accord,2018,2025,Yes,High Confidence Database,1.0
+Honda,Honda HR-V,2023,2025,Yes,High Confidence Database,1.0
+Honda,Honda e:N1,2022,2025,Yes,High Confidence Database,1.0
+Honda,Honda CR-V,2023,2025,Yes,High Confidence Database,1.0
+Honda,Honda Jazz,2020,2025,Yes,High Confidence Database,1.0
+Honda,Honda BR-V,2022,2025,Yes,High Confidence Database,0.9
+Honda,Honda Stream,2000,2014,No,High Confidence Database,1.0
+Honda,Honda Odyssey,2018,2025,Yes,High Confidence Database,0.9
+Honda,Honda CR-Z,2010,2016,No,High Confidence Database,1.0
+Hyundai,Hyundai Tucson,2022,2025,Yes,High Confidence Database,1.0
+Hyundai,Hyundai Santa Fe,2019,2025,Yes,High Confidence Database,1.0
+Hyundai,Hyundai Staria,2021,2025,Yes,High Confidence Database,1.0
+Hyundai,Hyundai i10,2020,2025,Yes,High Confidence Database,1.0
+Hyundai,Hyundai Creta,2020,2025,Yes,High Confidence Database,1.0
+Hyundai,Hyundai Kona,2018,2025,Yes,High Confidence Database,1.0
+Hyundai,Hyundai Kona Electric,2018,2025,Yes,High Confidence Database,1.0
+Hyundai,Hyundai Elantra,2021,2025,Yes,High Confidence Database,1.0
+Hyundai,Hyundai Ioniq,2022,2025,Yes,High Confidence Database,1.0
+Hyundai,Hyundai i30,2017,2025,Yes,High Confidence Database,1.0
+Hyundai,Hyundai i30 N,2017,2025,Yes,High Confidence Database,1.0
+Hyundai,Hyundai Ioniq 5,2022,2025,Yes,High Confidence Database,1.0
+Hyundai,Hyundai Ioniq 6,2023,2025,Yes,High Confidence Database,1.0
+Hyundai,Hyundai Veloster,2018,2022,No,High Confidence Database,1.0
+Hyundai,Hyundai Sonata,2020,2025,Yes,High Confidence Database,1.0
+Hyundai,Hyundai i40 Sedan,2011,2019,No,High Confidence Database,1.0
+Hyundai,Hyundai i40 Tourer,2011,2019,No,High Confidence Database,1.0
+Hyundai,Hyundai Palisade,2020,2025,Yes,High Confidence Database,1.0
+Hyundai,Hyundai Grand Starex,2007,2025,Yes,High Confidence Database,0.9
+Hyundai,Hyundai Genesis,2015,2016,No,High Confidence Database,1.0
+iCaur,iCaur V23,2023,2025,Yes,Model Variation Match,0.5
+iCaur,iCaur 03,2023,2025,Yes,Model Variation Match,0.5
+Infiniti,Infiniti Q50,2014,2025,Yes,High Confidence Database,1.0
+Infiniti,Infiniti Q60,2017,2025,Yes,High Confidence Database,1.0
+Infiniti,Infiniti Q70,2014,2019,No,High Confidence Database,1.0
+Infiniti,Infiniti QX50,2019,2025,Yes,High Confidence Database,1.0
+Infiniti,Infiniti QX70,2013,2017,No,High Confidence Database,1.0
+Infiniti,Infiniti QX80,2013,2025,Yes,High Confidence Database,1.0
+Isuzu,Isuzu D-MAX,2020,2025,Yes,High Confidence Database,1.0
+Isuzu,Isuzu MU-X,2021,2025,Yes,High Confidence Database,1.0
+JAC,JAC T9,2022,2025,Yes,High Confidence Database,0.9
+JAC,JAC T9 EV,2023,2025,Yes,High Confidence Database,0.9
+Jaguar,Jaguar XE,2015,2025,Yes,High Confidence Database,0.9
+Jaguar,Jaguar XF,2015,2025,Yes,High Confidence Database,0.9
+Jaguar,Jaguar XJ,2009,2019,No,High Confidence Database,1.0
+Jaguar,Jaguar F-Pace,2016,2025,Yes,Partial Word Match,0.8
+Jaguar,Jaguar I-Pace,2018,2025,Yes,Partial Word Match,0.8
+Jaguar,Jaguar XFR,2009,2015,No,High Confidence Database,1.0
+Jaguar,Jaguar XKR,2006,2014,No,High Confidence Database,1.0
+Jeep,Jeep Compass,2017,2025,Yes,High Confidence Database,1.0
+Jeep,Jeep Cherokee,2014,2023,No,High Confidence Database,1.0
+Jeep,Jeep Grand Cherokee,2021,2025,Yes,High Confidence Database,1.0
+Jeep,Jeep Grand Cherokee SRT,2012,2021,No,High Confidence Database,1.0
+Jeep,Jeep Wrangler,2018,2025,Yes,High Confidence Database,1.0
+Jetour,Jetour Dashing,2022,2025,Yes,High Confidence Database,0.9
+Jetour,Jetour VT9,2024,2025,Yes,High Confidence Database,0.9
+JMC,JMC Vigus Pro,2022,2025,Yes,High Confidence Database,0.9
+Kia,Kia Sportage,2022,2025,Yes,High Confidence Database,1.0
+Kia,Kia Niro EV,2022,2025,Yes,High Confidence Database,1.0
+Kia,Kia Sorento,2021,2025,Yes,High Confidence Database,1.0
+Kia,Kia Carnival,2022,2025,Yes,High Confidence Database,1.0
+Kia,Kia EV6,2022,2025,Yes,High Confidence Database,1.0
+Kia,Kia EV9,2024,2025,Yes,High Confidence Database,1.0
+Kia,Kia Picanto,2017,2025,Yes,High Confidence Database,1.0
+Kia,Kia Rio,2018,2025,Yes,High Confidence Database,1.0
+Kia,Kia Rio Sedan,2018,2025,Yes,High Confidence Database,1.0
+Kia,Kia Cerato,2018,2025,Yes,High Confidence Database,1.0
+Kia,Kia Cerato Koup,2009,2018,No,High Confidence Database,1.0
+Kia,Kia Optima,2016,2020,No,High Confidence Database,1.0
+Kia,Kia Stinger,2018,2025,Yes,High Confidence Database,1.0
+Kia,Kia Pregio,1997,2014,No,High Confidence Database,1.0
+Kia,Kia Seltos,2020,2025,Yes,High Confidence Database,1.0
+Land Rover,Land Rover Defender,2020,2025,Yes,High Confidence Database,1.0
+Land Rover,Land Rover Discovery Sport,2015,2025,Yes,High Confidence Database,0.9
+Land Rover,Land Rover Discovery,2015,2025,Yes,High Confidence Database,0.9
+Land Rover,Land Rover Range Rover Evoque,2019,2025,Yes,High Confidence Database,0.9
+Land Rover,Land Rover Range Rover Velar,2017,2025,Yes,High Confidence Database,0.9
+Land Rover,Land Rover Range Rover Sport,2022,2025,Yes,High Confidence Database,1.0
+Land Rover,Land Rover Range Rover,2019,2025,Yes,High Confidence Database,0.9
+Land Rover,Land Rover Freelander,2006,2014,No,High Confidence Database,1.0
+Leapmotor,Leapmotor C10,2024,2025,Yes,High Confidence Database,1.0
+Lexus,Lexus ES,2019,2025,Yes,High Confidence Database,1.0
+Lexus,Lexus LS,2018,2025,Yes,High Confidence Database,1.0
+Lexus,Lexus NX,2022,2025,Yes,High Confidence Database,1.0
+Lexus,Lexus RX,2023,2025,Yes,High Confidence Database,1.0
+Lexus,Lexus RZ,2023,2025,Yes,High Confidence Database,1.0
+Lexus,Lexus LX,2022,2025,Yes,High Confidence Database,1.0
+Lexus,Lexus LC,2017,2025,Yes,High Confidence Database,1.0
+Lexus,Lexus UX,2019,2025,Yes,High Confidence Database,1.0
+Lexus,Lexus LM,2019,2025,Yes,High Confidence Database,1.0
+Lexus,Lexus LBX,2023,2025,Yes,High Confidence Database,1.0
+Lexus,Lexus CT,2011,2020,No,High Confidence Database,1.0
+Lexus,Lexus IS,2021,2025,Yes,High Confidence Database,1.0
+Lexus,Lexus RC,2015,2025,Yes,High Confidence Database,1.0
+Lexus,Lexus RC F,2015,2025,Yes,High Confidence Database,1.0
+Lexus,Lexus GS,2012,2020,No,High Confidence Database,1.0
+Lexus,Lexus GS F,2016,2020,No,High Confidence Database,1.0
+Lotus,Lotus Eletre,2023,2025,Yes,High Confidence Database,1.0
+Lotus,Lotus Emira,2022,2025,Yes,High Confidence Database,1.0
+Lotus,Lotus Emeya,2024,2025,Yes,High Confidence Database,1.0
+Lotus,Lotus Elise,1996,2021,No,High Confidence Database,1.0
+Lotus,Lotus Exige Coupe,2000,2021,No,High Confidence Database,1.0
+Lotus,Lotus Exige Roadster,2013,2021,No,High Confidence Database,1.0
+Lotus,Lotus Evora,2009,2021,No,High Confidence Database,1.0
+Maserati,Maserati Ghibli,2014,2023,No,High Confidence Database,1.0
+Maxus,Maxus V80,2011,2025,Yes,High Confidence Database,0.9
+Maxus,Maxus MIFA 9,2022,2025,Yes,High Confidence Database,0.9
+Mazda,Mazda 2 Hatchback,2015,2025,Yes,High Confidence Database,1.0
+Mazda,Mazda 2 Sedan,2015,2025,Yes,High Confidence Database,1.0
+Mazda,Mazda 3 Hatchback,2019,2025,Yes,High Confidence Database,1.0
+Mazda,Mazda 3 Sedan,2019,2025,Yes,High Confidence Database,1.0
+Mazda,Mazda 6 Sedan,2013,2025,Yes,High Confidence Database,1.0
+Mazda,Mazda 6 Grand Touring,2013,2025,Yes,High Confidence Database,1.0
+Mazda,Mazda CX-3,2015,2025,Yes,High Confidence Database,1.0
+Mazda,Mazda CX-5,2017,2025,Yes,High Confidence Database,1.0
+Mazda,Mazda CX-8,2024,2025,Yes,High Confidence Database,1.0
+Mazda,Mazda CX-9,2016,2025,Yes,High Confidence Database,1.0
+Mazda,Mazda BT-50,2021,2025,Yes,High Confidence Database,1.0
+Mazda,Mazda MX-5,2015,2025,Yes,High Confidence Database,1.0
+Mazda,Mazda MX-30,2021,2025,Yes,High Confidence Database,1.0
+Mazda,Mazda CX-30,2020,2025,Yes,High Confidence Database,1.0
+Mazda,Mazda CX-60,2022,2025,Yes,High Confidence Database,1.0
+Mazda,Mazda CX-80,2024,2025,Yes,High Confidence Database,1.0
+Mazda,Mazda Biante,2008,2018,No,High Confidence Database,1.0
+Mazda,Mazda 5,2005,2018,No,High Confidence Database,1.0
+Mazda,Mazda 8,2006,2016,No,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG A-Class,2019,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz A-Class Sedan,2018,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG A-Class Sedan,2019,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG CLA,2019,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz GLA,2020,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG GLA,2020,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz EQA,2021,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz GLB,2019,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG GLB,2019,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz EQB,2021,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz C-Class,2021,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG C-Class,2021,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz GLC,2022,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz GLC Coupe,2016,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG GLC Coupe,2017,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz EQC,2019,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz E-Class,2016,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz GLE,2019,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG GLE,2019,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG GLE Coupe,2020,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz S-Class,2020,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz Maybach S-Class,2021,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz EQS,2021,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz GLS,2019,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz Maybach GLS,2020,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz G-Class,2018,2025,Yes,High Confidence Database,0.9
+Mercedes-Benz,Mercedes-Benz AMG G-Class,2018,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz Vito Tourer,2014,2025,Yes,High Confidence Database,0.9
+Mercedes-Benz,Mercedes-Benz AMG GT,2015,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG GT 4-Door,2019,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz EQE,2022,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG EQE,2023,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG EQS,2022,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG SL,2022,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz EQS SUV,2022,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz EQE SUV,2023,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG S-Class,2021,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz CLE,2024,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz Maybach EQS SUV,2023,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz EQV,2019,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz A-Class,2018,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz B-Class,2019,2025,Yes,High Confidence Database,0.9
+Mercedes-Benz,Mercedes-Benz CLA,2019,2025,Yes,High Confidence Database,0.9
+Mercedes-Benz,Mercedes-Benz C-Class Coupe,2015,2021,No,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG C-Class Coupe,2016,2021,No,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz C-Class Cabriolet,2016,2021,No,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG GLC,2017,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG E-Class,2017,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz E-Class Coupe,2017,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz E-Class Cabriolet,2017,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz CLS,2018,2025,Yes,High Confidence Database,0.9
+Mercedes-Benz,Mercedes-Benz AMG CLS,2018,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz GLE Coupe,2020,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz AMG S-Class Coupe,2014,2021,No,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz S-Class Cabriolet,2015,2021,No,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz V-Class,2014,2025,Yes,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz R-Class,2005,2017,No,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz SLC,2016,2020,No,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz SLC AMG,2016,2020,No,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz SL-Class,2012,2021,No,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz SLS AMG,2010,2014,No,High Confidence Database,1.0
+Mercedes-Benz,Mercedes-Benz SLS AMG Roadster,2011,2014,No,High Confidence Database,1.0
+MG,MG Cyberster,2024,2025,Yes,High Confidence Database,1.0
+MG,MG 4,2022,2025,Yes,High Confidence Database,1.0
+MG,MG 5,2021,2025,Yes,High Confidence Database,1.0
+MG,MG HS,2019,2025,Yes,High Confidence Database,1.0
+MG,MG ZS EV,2019,2025,Yes,High Confidence Database,1.0
+MG,MG S5,2016,2025,Yes,High Confidence Database,0.9
+MINI,MINI 3 Door,2014,2025,Yes,High Confidence Database,1.0
+MINI,MINI 5 Door,2014,2025,Yes,High Confidence Database,1.0
+MINI,MINI Aceman,2024,2025,Yes,High Confidence Database,1.0
+MINI,MINI Clubman,2015,2023,No,High Confidence Database,1.0
+MINI,MINI Countryman,2017,2025,Yes,High Confidence Database,1.0
+MINI,MINI Electric,2019,2025,Yes,High Confidence Database,1.0
+MINI,MINI Convertible,2016,2025,Yes,High Confidence Database,1.0
+MINI,MINI Coupe,2011,2015,No,High Confidence Database,1.0
+MINI,MINI Paceman,2013,2016,No,High Confidence Database,1.0
+Mitsubishi,Mitsubishi Triton,2019,2025,Yes,High Confidence Database,1.0
+Mitsubishi,Mitsubishi Xpander,2017,2025,Yes,High Confidence Database,1.0
+Mitsubishi,Mitsubishi Mirage,2012,2025,Yes,High Confidence Database,1.0
+Mitsubishi,Mitsubishi Attrage,2013,2025,Yes,High Confidence Database,1.0
+Mitsubishi,Mitsubishi Lancer,2007,2017,No,High Confidence Database,1.0
+Mitsubishi,Mitsubishi Lancer Sportback,2007,2017,No,Partial Word Match,0.8
+Mitsubishi,Mitsubishi ASX,2010,2023,No,High Confidence Database,1.0
+Mitsubishi,Mitsubishi Outlander,2022,2025,Yes,High Confidence Database,1.0
+Mitsubishi,Mitsubishi Pajero,2016,2025,Yes,High Confidence Database,1.0
+Mitsubishi,Mitsubishi Pajero Sport,2016,2025,Yes,High Confidence Database,1.0
+Neta,Neta Neta V,2020,2025,Yes,High Confidence Database,1.0
+Neta,Neta Neta X,2023,2025,Yes,High Confidence Database,1.0
+Nissan,Nissan Almera,2020,2025,Yes,High Confidence Database,1.0
+Nissan,Nissan Leaf,2020,2025,Yes,Conservative Estimate,0.3
+Nissan,Nissan Serena S-Hybrid,2016,2025,Yes,High Confidence Database,1.0
+Nissan,Nissan X-Trail,2020,2025,Yes,Conservative Estimate,0.3
+Nissan,Nissan Navara,2020,2025,Yes,Conservative Estimate,0.3
+Nissan,Nissan NV200,2009,2025,Yes,High Confidence Database,0.9
+Nissan,Nissan Kicks e-Power,2020,2025,Yes,High Confidence Database,1.0
+Nissan,Nissan Latio Sedan,2012,2019,No,High Confidence Database,1.0
+Nissan,Nissan Latio Hatchback,2012,2019,No,High Confidence Database,1.0
+Nissan,Nissan Sylphy,2019,2025,Yes,High Confidence Database,1.0
+Nissan,Nissan Teana,2013,2025,Yes,High Confidence Database,0.9
+Nissan,Nissan X-Gear,2005,2014,No,High Confidence Database,1.0
+Nissan,Nissan Grand Livina,2007,2019,No,High Confidence Database,1.0
+Nissan,Nissan Murano,2015,2025,Yes,High Confidence Database,1.0
+Nissan,Nissan Elgrand,2010,2025,Yes,High Confidence Database,0.9
+Nissan,Nissan 370Z Coupe,2009,2020,No,High Confidence Database,1.0
+Nissan,Nissan 370Z Roadster,2009,2020,No,High Confidence Database,1.0
+Nissan,Nissan NV350 Urvan,2012,2025,Yes,High Confidence Database,1.0
+Perodua,Perodua Axia,2014,2025,Yes,High Confidence Database,1.0
+Perodua,Perodua Bezza,2016,2025,Yes,High Confidence Database,1.0
+Perodua,Perodua Myvi,2018,2025,Yes,High Confidence Database,1.0
+Perodua,Perodua Alza,2022,2025,Yes,High Confidence Database,1.0
+Perodua,Perodua Aruz,2019,2025,Yes,High Confidence Database,1.0
+Perodua,Perodua Ativa,2021,2025,Yes,High Confidence Database,1.0
+Perodua,Perodua Viva,2007,2014,No,High Confidence Database,1.0
+Peugeot,Peugeot 408,2022,2025,Yes,High Confidence Database,1.0
+Peugeot,Peugeot 2008,2020,2025,Yes,High Confidence Database,1.0
+Peugeot,Peugeot 3008,2016,2025,Yes,High Confidence Database,1.0
+Peugeot,Peugeot 5008,2017,2025,Yes,High Confidence Database,1.0
+Peugeot,Peugeot Landtrek,2020,2025,Yes,High Confidence Database,1.0
+Peugeot,Peugeot 208,2019,2025,Yes,High Confidence Database,1.0
+Peugeot,Peugeot 208 GTi,2012,2019,No,High Confidence Database,1.0
+Peugeot,Peugeot 308,2021,2025,Yes,High Confidence Database,1.0
+Peugeot,Peugeot 508,2018,2025,Yes,High Confidence Database,1.0
+Peugeot,Peugeot 508 SW,2019,2025,Yes,High Confidence Database,1.0
+Peugeot,Peugeot RCZ,2010,2015,No,High Confidence Database,1.0
+Porsche,Porsche Panamera,2017,2025,Yes,High Confidence Database,1.0
+Porsche,Porsche Cayenne,2018,2025,Yes,High Confidence Database,1.0
+Proton,Proton Saga,2016,2025,Yes,High Confidence Database,1.0
+Proton,Proton Iriz,2014,2025,Yes,High Confidence Database,1.0
+Proton,Proton Persona,2016,2025,Yes,High Confidence Database,1.0
+Proton,Proton S70,2023,2025,Yes,High Confidence Database,1.0
+Proton,Proton X50,2020,2025,Yes,High Confidence Database,1.0
+Proton,Proton X70,2018,2025,Yes,High Confidence Database,1.0
+Proton,Proton X90,2024,2025,Yes,High Confidence Database,1.0
+Proton,Proton eMas 7,2020,2025,Yes,Conservative Estimate,0.3
+Proton,Proton eMas 5,2020,2025,Yes,Conservative Estimate,0.3
+Proton,Proton Satria Neo,2020,2025,Yes,Conservative Estimate,0.3
+Proton,Proton Preve,2020,2025,Yes,Conservative Estimate,0.3
+Proton,Proton Suprima S,2020,2025,Yes,Conservative Estimate,0.3
+Proton,Proton Inspira,2020,2025,Yes,Conservative Estimate,0.3
+Proton,Proton Perdana,2020,2025,Yes,Conservative Estimate,0.3
+Proton,Proton Ertiga,2020,2025,Yes,Conservative Estimate,0.3
+Proton,Proton Exora,2020,2025,Yes,Conservative Estimate,0.3
+Renault,Renault Fluence,2009,2016,No,High Confidence Database,1.0
+Renault,Renault Captur,2013,2025,Yes,High Confidence Database,1.0
+Renault,Renault Koleos,2017,2025,Yes,High Confidence Database,1.0
+Renault,Renault Clio,2019,2025,Yes,High Confidence Database,1.0
+Renault,Renault Megane RS,2017,2022,No,High Confidence Database,1.0
+Renault,Renault Zoe,2012,2024,No,High Confidence Database,1.0
+Renault,Renault Megane,2017,2022,No,High Confidence Database,1.0
+Renault,Renault Twizy,2012,2024,No,High Confidence Database,1.0
+Renault,Renault Clio RS,2013,2019,No,High Confidence Database,1.0
+smart,smart #1,2022,2025,Yes,High Confidence Database,1.0
+smart,smart #3,2023,2025,Yes,High Confidence Database,1.0
+smart,smart #5,2024,2025,Yes,High Confidence Database,1.0
+Subaru,Subaru WRX,2022,2025,Yes,High Confidence Database,1.0
+Subaru,Subaru Outback,2020,2025,Yes,High Confidence Database,1.0
+Subaru,Subaru XV,2018,2025,Yes,High Confidence Database,1.0
+Subaru,Subaru Forester,2019,2025,Yes,High Confidence Database,1.0
+Subaru,Subaru BRZ,2022,2025,Yes,High Confidence Database,1.0
+Subaru,Subaru Legacy Sedan,2020,2025,Yes,High Confidence Database,1.0
+Subaru,Subaru Legacy Wagon,2020,2025,Yes,High Confidence Database,0.9
+Suzuki,Suzuki Swift Sport,2018,2025,Yes,High Confidence Database,1.0
+Suzuki,Suzuki Jimny,2018,2025,Yes,High Confidence Database,1.0
+Suzuki,Suzuki Jimny 5-Door,2024,2025,Yes,High Confidence Database,1.0
+Suzuki,Suzuki Alto,2015,2025,Yes,High Confidence Database,1.0
+Suzuki,Suzuki Swift,2017,2025,Yes,High Confidence Database,1.0
+Suzuki,Suzuki SX4,2006,2014,No,High Confidence Database,1.0
+Suzuki,Suzuki S-Cross,2013,2025,Yes,High Confidence Database,1.0
+Suzuki,Suzuki Kizashi,2009,2015,No,High Confidence Database,1.0
+Suzuki,Suzuki Grand Vitara,2022,2025,Yes,High Confidence Database,1.0
+Tesla,Tesla Model 3,2017,2025,Yes,High Confidence Database,1.0
+Tesla,Tesla Model Y,2020,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Yaris,2020,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota GR Yaris,2020,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Vios,2013,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Corolla,2020,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Camry,2018,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Veloz,2022,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Innova Zenix,2022,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Alphard,2015,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Vellfire,2015,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Corolla Cross,2021,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Fortuner,2016,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Harrier,2020,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Hilux,2016,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota GR Supra,2020,2025,Yes,Partial Word Match,0.8
+Toyota,Toyota Hiace,2019,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota GR86,2022,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota GR Corolla,2023,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Avanza,2022,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Sienta,2016,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Innova,2022,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Previa,2019,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Rush,2018,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota C-HR,2016,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota RAV4,2019,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota 86,2022,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Prius,2024,2025,Yes,High Confidence Database,1.0
+Toyota,Toyota Prius c,2011,2019,No,High Confidence Database,1.0
+Volkswagen,Volkswagen Golf GTI,2021,2025,Yes,High Confidence Database,1.0
+Volkswagen,Volkswagen Golf R,2021,2025,Yes,High Confidence Database,1.0
+Volkswagen,Volkswagen Arteon,2017,2025,Yes,High Confidence Database,1.0
+Volkswagen,Volkswagen Tiguan Allspace,2017,2025,Yes,High Confidence Database,1.0
+Volkswagen,Volkswagen Touareg,2018,2025,Yes,High Confidence Database,1.0
+Volkswagen,Volkswagen Vento,2010,2020,No,High Confidence Database,1.0
+Volkswagen,Volkswagen Polo,2018,2025,Yes,High Confidence Database,1.0
+Volkswagen,Volkswagen Polo GTI,2018,2025,Yes,High Confidence Database,0.9
+Volkswagen,Volkswagen Jetta,2019,2025,Yes,High Confidence Database,1.0
+Volkswagen,Volkswagen Golf,2020,2025,Yes,High Confidence Database,1.0
+Volkswagen,Volkswagen Beetle,2011,2019,No,High Confidence Database,1.0
+Volkswagen,Volkswagen Scirocco,2008,2017,No,High Confidence Database,1.0
+Volkswagen,Volkswagen Scirocco R,2009,2017,No,High Confidence Database,1.0
+Volkswagen,Volkswagen Eos,2006,2015,No,High Confidence Database,1.0
+Volkswagen,Volkswagen Passat,2015,2025,Yes,High Confidence Database,1.0
+Volkswagen,Volkswagen CC,2008,2017,No,High Confidence Database,1.0
+Volkswagen,Volkswagen Passat CC R-Line,2012,2017,No,High Confidence Database,1.0
+Volkswagen,Volkswagen Tiguan,2016,2025,Yes,High Confidence Database,1.0
+Volkswagen,Volkswagen Cross Touran,2010,2015,No,High Confidence Database,1.0
+Volkswagen,Volkswagen Sharan,2010,2025,Yes,High Confidence Database,0.9
+Volvo,Volvo EX30,2024,2025,Yes,High Confidence Database,1.0
+Volvo,Volvo EX90,2024,2025,Yes,High Confidence Database,1.0
+Volvo,Volvo EC40,2022,2025,Yes,High Confidence Database,1.0
+Volvo,Volvo XC40,2018,2025,Yes,High Confidence Database,1.0
+Volvo,Volvo XC40 Recharge Electric,2020,2025,Yes,High Confidence Database,1.0
+Volvo,Volvo S60,2019,2025,Yes,High Confidence Database,1.0
+Volvo,Volvo V60,2018,2025,Yes,High Confidence Database,0.9
+Volvo,Volvo XC60,2017,2025,Yes,High Confidence Database,1.0
+Volvo,Volvo S90,2016,2025,Yes,High Confidence Database,1.0
+Volvo,Volvo XC90,2015,2025,Yes,High Confidence Database,1.0
+Volvo,Volvo V40,2012,2019,No,High Confidence Database,1.0
+Volvo,Volvo S80,2006,2016,No,High Confidence Database,1.0
+Volvo,Volvo V90,2016,2025,Yes,High Confidence Database,1.0
+Xpeng,Xpeng G6,2023,2025,Yes,High Confidence Database,1.0
+Xpeng,Xpeng X9,2024,2025,Yes,High Confidence Database,1.0
+Zeekr,Zeekr X,2023,2025,Yes,High Confidence Database,1.0
+Zeekr,Zeekr 009,2022,2025,Yes,High Confidence Database,1.0
+Zeekr,Zeekr 7X,2024,2025,Yes,High Confidence Database,1.0
