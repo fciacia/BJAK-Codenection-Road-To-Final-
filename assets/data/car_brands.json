@@ -1,0 +1,43 @@
+{
+  "brands": [
+    {
+      "brand": "Toyota",
+      "aliases": ["Toy", "TOY"],
+      "models": ["Camry", "Corolla", "Vios", "Altis", "RAV4", "Fortuner", "Innova"]
+    },
+    {
+      "brand": "Honda",
+      "aliases": ["HON"],
+      "models": ["Civic", "Accord", "CR-V", "City", "HR-V", "Jazz"]
+    },
+    {
+      "brand": "BMW",
+      "aliases": ["BM", "BMV"],
+      "models": ["320i", "330i", "520i", "530i", "X1", "X3", "X5"]
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "aliases": ["Merc", "Benz", "MB"],
+      "models": ["A200", "C200", "E200", "GLA", "GLC", "S400"]
+    },
+    {
+      "brand": "Perodua",
+      "aliases": ["P2", "PDua"],
+      "models": ["Myvi", "Axia", "Bezza", "Alza", "Ativa", "Kancil"]
+    },
+    {
+      "brand": "Proton",
+      "aliases": ["PRO"],
+      "models": ["Saga", "X50", "X70", "Persona", "Iriz", "Exora"]
+    }
+  ],
+  "characterMappings": {
+    "0": "O",
+    "1": "I",
+    "3": "E",
+    "4": "A",
+    "5": "S",
+    "7": "T",
+    "8": "B"
+  }
+}
