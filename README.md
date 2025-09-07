@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BJAK Sure - Revolutionizing Car Insurance Management
 
 ## 🌟 Project Overview
@@ -214,3 +215,6 @@ lib/
 ├── widgets/         # Reusable components
 └── validation/      # Validation engine
 ```
+=======
+# BJAK-Codenection-Road-To-Final-
+>>>>>>> 4ec10d5a42295a103c3f449b9ca20ce480461039
